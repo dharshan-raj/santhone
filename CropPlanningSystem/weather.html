@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather - Crop Planning System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="container">
+                <h1 class="logo">Crop Planning System</h1>
+                <ul class="nav-links">
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                    <li><a href="recommendation.html">Recommendation</a></li>
+                    <li><a href="weather.html">Weather</a></li>
+                    <li><a href="market.html">Market</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><button id="logoutBtn" class="btn">Logout</button></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="weather-section">
+        <div class="container">
+            <h2>Weather Information</h2>
+            <div class="weather-cards">
+                <div class="card">
+                    <h4>Temperature</h4>
+                    <p id="temperature">25°C</p>
+                </div>
+                <div class="card">
+                    <h4>Rainfall</h4>
+                    <p id="rainfall">50 mm</p>
+                </div>
+                <div class="card">
+                    <h4>Humidity</h4>
+                    <p id="humidity">60%</p>
+                </div>
+            </div>
+            <div class="alert" id="weatherAlert">Weather condition: Good</div>
+            <button id="refreshWeather" class="btn">Refresh Weather</button>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 Crop Planning & Decision Support System. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
